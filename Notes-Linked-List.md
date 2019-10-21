@@ -26,5 +26,10 @@ List - Head (Type of Node)
 Node.value = some value
 Node.next = a different node, with a value and a next
 
+## Challenges for DA #1 -
+Defining Linked Lists -head: {node}
+Defining Node -value{any} next{node}
+Defining Linked List Traverse()
+
 
 
