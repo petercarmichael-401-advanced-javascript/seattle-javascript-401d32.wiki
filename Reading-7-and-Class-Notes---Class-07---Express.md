@@ -6,3 +6,15 @@
 - Express is non opinionated. This means it doesn't really tell you what to do. It's not going to make decisions for you. It will give you access to what it has, and let you do the rest.
 ## Middleware
 - This is a piece of technology that sits between the request and response.
+
+## Function Currying
+- A function that returns another function
+
+```js
+function myCurriedFunction(name){
+
+    return function(greeting) {
+      return `${greeting} ${name}`;
+    }
+}
+```
