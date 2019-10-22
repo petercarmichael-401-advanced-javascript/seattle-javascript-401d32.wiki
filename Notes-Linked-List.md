@@ -31,5 +31,34 @@ Defining Linked Lists -head: {node}
 Defining Node -value{any} next{node}
 Defining Linked List Traverse()
 
+```js
+class Node{
+      constructor(value) {
+          this.value = value;
+          this.next = null;
+              }
+         }
+```
+```js
+class LinkedList {
+   constructor() {
+      this.head = null;
+      }
+     // traversing a linked list
+     traverse() {
+       let current = this.head;
+       while(current.next){
+        console.log(current.value)
+        current = current.next;
+       }
+    }
+
+const node1 = new Node(1);
+const ll = new LinkedList();
+
+ll.head = Node1;
+ll.head.next = new Node(2);
+```
+
 
 
