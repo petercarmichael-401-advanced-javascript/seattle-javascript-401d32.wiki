@@ -21,4 +21,4 @@
 4. Auth Server -> once that passes, send (res.token) token to resource server
 5. Client -> makes request to resource server on user behalf
 
-![](https://imgur.com/gallery/GRo3SC0)
+![](https://i.imgur.com/8y8EttH.png)
