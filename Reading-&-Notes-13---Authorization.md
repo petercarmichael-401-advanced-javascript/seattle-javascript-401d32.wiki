@@ -16,6 +16,16 @@
 - User makes a request using a token
 - If token checkout out, we send them their requested resources.
 
+## Authorization
+- Global Authorization Standard
+- Maybe we don't want all of our users to be able to do everything?
+- List of Roles
+- List of Capabilities: Read, Write, Update, Delete
+- What does this mean for our backend?
+- What does this mean for our frontend? - conditionally render items in our forms / buttons / menus
+- This is token based.
+
+
 
 
 
