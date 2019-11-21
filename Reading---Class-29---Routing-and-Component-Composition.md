@@ -30,3 +30,18 @@ return (
    <RenderIf>
 )
 ```
+## Building Complex Apps
+- Our apps are going to start to be filled with many more components
+- We need to plan out how our apps are composed
+- What is the purpose of my component?
+- Display Data? If so, what data does it need and from where?
+- Collecting from data. What sort of data does it need?
+- Fetching from an API? When? On click? Right when it loads?
+- Toggling or Changing component state?
+- What is our app hierarchy?
+- Is there any data that children depend on?
+- What is the relationship between children?
+- How are we justifying that relationship?
+
+     
+
