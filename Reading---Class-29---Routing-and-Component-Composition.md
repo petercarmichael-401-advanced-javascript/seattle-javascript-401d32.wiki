@@ -42,6 +42,9 @@ return (
 - Is there any data that children depend on?
 - What is the relationship between children?
 - How are we justifying that relationship?
+## It helps to think of your components as cards in a deck
+
+
 
      
 
