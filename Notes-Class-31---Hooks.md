@@ -22,4 +22,8 @@ const Name = () => {
 }
 ```
 
+## useState
+- We now have to import the ability to use values like `this.state` (but is not the same);
+- now we use getters and setters
+
 
