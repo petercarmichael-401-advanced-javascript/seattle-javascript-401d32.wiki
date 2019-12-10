@@ -8,3 +8,5 @@
 
 - React Native projects can talk directly to the built in Phone APIs
 
+
+URL in react native, this means a different feature in the mobile app, rather than an online API
