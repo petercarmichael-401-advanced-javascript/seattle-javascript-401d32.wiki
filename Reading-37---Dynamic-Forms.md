@@ -2,7 +2,8 @@ React uses stateful forms. Unlike other DOM elements, react forms behave differe
 
 With react Hooks, we have many libraries that help with forms. We can use the useForm hook which allows us to pass the form data anywhere we please. Here is a snippet of code that I was really impressed with for using forms with hooks. Taken from https://rangle.io/blog/simplifying-controlled-inputs-with-hooks/
 
-`import React, { useState } from "react";
+```js
+import React, { useState } from "react";
 
 export function NameForm(props) {
   const [name, setName] = useState("");
@@ -24,4 +25,5 @@ export function NameForm(props) {
       <input type="submit" value="Submit" />
     </form>
   );
-}`
+}
+```
